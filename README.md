@@ -15,6 +15,7 @@ Legal Disclaimer: This website does not engage in the acquisition, exfiltration,
 
 | Domain | Description | Source URL |
 |--------|-------------|------------|
+| inv.bg | inv.bg is a Bulgarian online invoicing and e-document SaaS platform; a threat actor reportedly leaked data of about 6,000 customers, internal Mattermost chats and documents, and dashboard data and invoices of around 21 customers, including madjarov.bg (91k invoices) and dekra-automotive.bg. | https://pwnforums.st/Thread-DOCUMENTS-inv-bg-SasS-customers-invoises-internal-docs |
 | toplivo.bg | TOPLIVO AD (toplivo.bg) is a Bulgarian company in fuel trading and construction materials, listed in October 2026 as a victim of the n0n ransomware group on its leak site, with the ransom reportedly not paid and the data marked as exposed. | https://socradar.io/free-tools/ransomware-intelligence/victims/toplivo-ad-n0n-a147dbd8 |
 | plesio.bg | The plesio.bg database (207,903 unique rows, reportedly including email and password pairs) was reportedly put up for sale on a hacking forum by the actor TrojaSec. | https://bf.st/Thread-DATABASE-Leak-Plesio-bg-207-903-unique-rows-TrojaSEC |
 | kindyroo.bg | KindyROO (kindyroo.bg) is a Bulgarian education center platform whose administrative panel and database were reportedly accessed by a threat actor, who claims exposure of parents' and children's personal data, contact details, enrollment and booking records, and the ability to email parents. | https://x.com/CyberPulse56/status/2112013559098163458 |
