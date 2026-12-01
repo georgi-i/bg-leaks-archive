@@ -2163,6 +2163,20 @@
         "assets/images/breaches/toplivo.bg.2.png",
         "assets/images/breaches/toplivo.bg.3.png"
       ]
+    },
+    {
+      "id": 166,
+      "organization": "inv.bg",
+      "type": "private",
+      "description": {
+        "en": "inv.bg is a Bulgarian online invoicing and e-document SaaS platform; a threat actor reportedly leaked data of about 6,000 customers, internal Mattermost chats and documents, and dashboard data and invoices of around 21 customers, including madjarov.bg (91k invoices) and dekra-automotive.bg.",
+        "bg": "inv.bg е българска онлайн SaaS платформа за електронни фактури и документи; според твърдения заплашващ актьор е публикувал данни на около 6000 клиенти, вътрешни Mattermost чатове и документи, както и данни от таблата и фактури на около 21 клиенти, сред които madjarov.bg (91 хил. фактури) и dekra-automotive.bg."
+      },
+      "source": "https://pwnforums.st/Thread-DOCUMENTS-inv-bg-SasS-customers-invoises-internal-docs",
+      "images": [
+        "assets/images/breaches/inv.bg.png",
+        "assets/images/breaches/inv.bg.2.png"
+      ]
     }
   ]
 }
