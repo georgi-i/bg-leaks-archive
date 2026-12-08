@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T12:53:20.732824Z",
+  "generated": "2026-12-08T14:02:46.951147Z",
   "victims": [
     {
       "id": "VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
@@ -85,15 +85,18 @@
       "data_size": null,
       "screenshot": "",
       "infostealer": {
-        "update": "2026-09-15T07:08:55",
+        "update": "2026-12-07T18:45:34",
         "employees": 1,
         "users": 1,
         "thirdparties": 0,
         "employees_url": 1,
         "users_url": 1,
-        "last_employee_compromised": null,
-        "last_user_compromised": null,
-        "infostealer_stats": {}
+        "last_employee_compromised": "2024-09-13T00:00:00+00:00",
+        "last_user_compromised": "2021-05-27T09:36:32+00:00",
+        "infostealer_stats": {
+          "StealC": 1,
+          "Generic Stealer": 1
+        }
       },
       "press": null,
       "permalink": "https://www.ransomware.live/id/QXB0ZWtpIE1hcmVzaGtpQHRoZWdlbnRsZW1lbg",
@@ -159,15 +162,30 @@
       "data_size": null,
       "screenshot": "https://images.ransomware.live/victims/c229f589b162a61d4a2781efc8cc6727.png",
       "infostealer": {
-        "update": "2026-07-18T16:26:20",
+        "update": "2026-12-08T07:49:52",
         "employees": 0,
-        "users": 230,
+        "users": 246,
         "thirdparties": 1,
         "employees_url": 0,
-        "users_url": 23,
-        "last_employee_compromised": null,
-        "last_user_compromised": null,
-        "infostealer_stats": {}
+        "users_url": 24,
+        "last_employee_compromised": "1970-01-01T00:00:00+00:00",
+        "last_user_compromised": "2026-11-30T04:09:16+00:00",
+        "infostealer_stats": {
+          "Lumma": 39,
+          "Vidar": 7,
+          "StealC": 9,
+          "Azorult": 5,
+          "Acreed": 7,
+          "Taurus": 2,
+          "RedLine": 93,
+          "Warden Stealer": 2,
+          "Mystic": 1,
+          "Remus": 3,
+          "Raccoon": 17,
+          "CRYPTBOT": 1,
+          "Generic Stealer": 55,
+          "UNKNOWN": 2
+        }
       },
       "press": null,
       "permalink": "https://www.ransomware.live/id/ZXVyb2lucy5iZ0BrcnliaXQ",
