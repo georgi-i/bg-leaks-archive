@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:09:09.749771Z",
+  "generated": "2026-12-10T17:52:05.590466Z",
   "victims": [
     {
       "id": "VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
@@ -10,7 +10,7 @@
       "description": "No description.",
       "post_url": "",
       "ransom": null,
-      "data_size": null,
+      "data_size": "Encrypted Only",
       "screenshot": "",
       "infostealer": "",
       "press": null,
@@ -113,7 +113,7 @@
       "description": "Konica Minolta Bulgaria is a company with its own sales, marketing, and technical structure, and is part of the global brand specializing in innovative business and IT solutions. The company established its presence in Bulgaria in 2005 and has experienced continuous growth ever since.",
       "post_url": "http://pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion/company/konica-minolta-bulgaria",
       "ransom": null,
-      "data_size": null,
+      "data_size": "235GB",
       "screenshot": "https://images.ransomware.live/victims/d5eaf1eaabe24cbbd66db634633639ef.png",
       "infostealer": "",
       "press": null,
@@ -171,20 +171,20 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:09:16+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 2,
-          "Taurus": 2,
+          "Generic Stealer": 55,
           "Remus": 3,
           "Mystic": 1,
-          "Azorult": 5,
-          "Acreed": 7,
-          "StealC": 9,
           "Warden Stealer": 2,
           "RedLine": 93,
-          "Generic Stealer": 55,
+          "Taurus": 2,
           "CRYPTBOT": 1,
-          "Raccoon": 17,
           "Lumma": 39,
-          "Vidar": 7
+          "Acreed": 7,
+          "Azorult": 5,
+          "Vidar": 7,
+          "StealC": 9,
+          "Raccoon": 17,
+          "UNKNOWN": 2
         }
       },
       "press": null,
