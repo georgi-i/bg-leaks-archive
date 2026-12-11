@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T17:52:05.590466Z",
+  "generated": "2026-12-11T19:10:15.271723Z",
   "victims": [
     {
       "id": "VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
@@ -94,8 +94,8 @@
         "last_employee_compromised": "2024-09-13T00:00:00+00:00",
         "last_user_compromised": "2021-05-27T09:36:32+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 1,
-          "StealC": 1
+          "StealC": 1,
+          "Generic Stealer": 1
         }
       },
       "press": null,
@@ -134,15 +134,17 @@
       "data_size": null,
       "screenshot": "",
       "infostealer": {
-        "update": "2026-07-19T12:30:08",
+        "update": "2026-12-10T23:50:37",
         "employees": 0,
         "users": 1,
         "thirdparties": 1,
         "employees_url": 0,
         "users_url": 2,
-        "last_employee_compromised": null,
-        "last_user_compromised": null,
-        "infostealer_stats": {}
+        "last_employee_compromised": "1970-01-01T00:00:00+00:00",
+        "last_user_compromised": "2023-08-24T00:00:00+00:00",
+        "infostealer_stats": {
+          "Raccoon": 1
+        }
       },
       "press": "https://paragraf.bg/evrohold-i-evroins-spryaha-masirana-hakerska-ataka-sreshtu-svoyata-dejnost/",
       "permalink": "https://www.ransomware.live/id/ZXVyb2hvbGQuYmdAa3J5Yml0",
@@ -172,19 +174,19 @@
         "last_user_compromised": "2026-11-30T04:09:16+00:00",
         "infostealer_stats": {
           "Generic Stealer": 55,
-          "Remus": 3,
-          "Mystic": 1,
-          "Warden Stealer": 2,
-          "RedLine": 93,
-          "Taurus": 2,
-          "CRYPTBOT": 1,
-          "Lumma": 39,
           "Acreed": 7,
+          "Warden Stealer": 2,
+          "CRYPTBOT": 1,
+          "Raccoon": 17,
           "Azorult": 5,
+          "UNKNOWN": 2,
+          "Taurus": 2,
+          "Mystic": 1,
+          "Lumma": 39,
           "Vidar": 7,
           "StealC": 9,
-          "Raccoon": 17,
-          "UNKNOWN": 2
+          "Remus": 3,
+          "RedLine": 93
         }
       },
       "press": null,
