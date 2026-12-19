@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:17:11.360705Z",
+  "generated": "2026-12-19T08:58:04.809834Z",
   "victims": [
     {
       "id": "VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
@@ -94,8 +94,8 @@
         "last_employee_compromised": "2024-09-13T00:00:00+00:00",
         "last_user_compromised": "2021-05-27T09:36:32+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "Generic Stealer": 1
+          "Generic Stealer": 1,
+          "StealC": 1
         }
       },
       "press": null,
