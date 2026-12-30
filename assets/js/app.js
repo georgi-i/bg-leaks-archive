@@ -455,6 +455,12 @@ function initializeModal() {
         if (e.target === elements.modal) closeImageModal();
     });
 
+    // Lets the CSS size the image from its aspect ratio
+    elements.modalImage.addEventListener('load', () => {
+        const { naturalWidth, naturalHeight, style } = elements.modalImage;
+        if (naturalHeight) style.setProperty('--ratio', naturalWidth / naturalHeight);
+    });
+
     elements.prevBtn.addEventListener('click', () => navigateImage(-1));
     elements.nextBtn.addEventListener('click', () => navigateImage(1));
 
