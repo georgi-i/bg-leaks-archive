@@ -723,12 +723,16 @@ html[data-theme="dark"] .leak-card:hover {
 
 .modal-content {
     position: relative;
-    max-width: 90%;
-    max-height: 90%;
+    flex-shrink: 0;
 }
 
+/* Explicit width from the viewport and the image's aspect ratio (--ratio, set
+   in app.js on load), not from the shrink-to-fit parent: percentages there are
+   circular, and some images showed up tiny in Safari. */
 .modal-content img {
-    max-width: 100%;
+    --max-w: min(90vw, calc(100vw - 48px));
+    width: min(var(--max-w), calc(85vh * var(--ratio, 1.6)));
+    height: auto;
     max-height: 85vh;
     border-radius: var(--radius-m);
     display: block;
