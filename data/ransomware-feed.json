@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:49:22.018639Z",
+  "generated": "2027-01-02T10:00:29.424417Z",
   "victims": [
     {
       "id": "VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
@@ -173,20 +173,20 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:09:16+00:00",
         "infostealer_stats": {
+          "Remus": 3,
+          "Raccoon": 17,
+          "CRYPTBOT": 1,
           "Generic Stealer": 55,
           "UNKNOWN": 2,
-          "CRYPTBOT": 1,
-          "Raccoon": 17,
-          "Remus": 3,
-          "Mystic": 1,
-          "Warden Stealer": 2,
-          "RedLine": 93,
-          "Taurus": 2,
-          "Acreed": 7,
-          "Azorult": 5,
           "StealC": 9,
+          "Azorult": 5,
+          "Acreed": 7,
           "Vidar": 7,
-          "Lumma": 39
+          "Lumma": 39,
+          "Taurus": 2,
+          "RedLine": 93,
+          "Warden Stealer": 2,
+          "Mystic": 1
         }
       },
       "press": null,
